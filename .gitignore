@@ -1,0 +1,33 @@
+
+# =====================================
+# CLARAMED POST-ALTA
+# =====================================
+
+# 1. Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+*.key
+
+# 2. Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 3. Entornos virtuales
+.venv/
+venv/
+env/
+
+# 4. Configuración local de VS Code
+.vscode/
+
+# 5. Datos de pacientes y seguimientos
+datos/altas.json
+datos/seguimientos.json
+datos/colaboracion/
+
+# 6. Logs y archivos temporales
+*.log
+*.tmp
