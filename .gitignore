@@ -31,3 +31,6 @@ datos/colaboracion/
 # 6. Logs y archivos temporales
 *.log
 *.tmp
+
+# Archivos del prototipo anterior
+data_clinica.txt
